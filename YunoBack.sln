@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.API", "Yuno.API\Yuno.API.csproj", "{5697C085-6741-46CF-B9AF-9CB2E36FB34E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.DTO", "Yuno.DTO\Yuno.DTO.csproj", "{18CFBF97-A0B3-4A31-A671-B10C79963B60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.Model", "Yuno.Model\Yuno.Model.csproj", "{C3C2FF2E-76CD-4AFC-ADAC-CF7912401D45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.Repository", "Yuno.Repository\Yuno.Repository.csproj", "{3BE065E0-3735-4862-8DE8-9294FD7CF816}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.Service", "Yuno.Service\Yuno.Service.csproj", "{9A6C72EE-050B-4899-9F2C-A779BF835996}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuno.Utilities", "Yuno.Utilities\Yuno.Utilities.csproj", "{A2240354-3CAA-4474-ADA3-68A530DE6260}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5697C085-6741-46CF-B9AF-9CB2E36FB34E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5697C085-6741-46CF-B9AF-9CB2E36FB34E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5697C085-6741-46CF-B9AF-9CB2E36FB34E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5697C085-6741-46CF-B9AF-9CB2E36FB34E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18CFBF97-A0B3-4A31-A671-B10C79963B60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18CFBF97-A0B3-4A31-A671-B10C79963B60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18CFBF97-A0B3-4A31-A671-B10C79963B60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18CFBF97-A0B3-4A31-A671-B10C79963B60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3C2FF2E-76CD-4AFC-ADAC-CF7912401D45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3C2FF2E-76CD-4AFC-ADAC-CF7912401D45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3C2FF2E-76CD-4AFC-ADAC-CF7912401D45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3C2FF2E-76CD-4AFC-ADAC-CF7912401D45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BE065E0-3735-4862-8DE8-9294FD7CF816}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BE065E0-3735-4862-8DE8-9294FD7CF816}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BE065E0-3735-4862-8DE8-9294FD7CF816}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BE065E0-3735-4862-8DE8-9294FD7CF816}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A6C72EE-050B-4899-9F2C-A779BF835996}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A6C72EE-050B-4899-9F2C-A779BF835996}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A6C72EE-050B-4899-9F2C-A779BF835996}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A6C72EE-050B-4899-9F2C-A779BF835996}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2240354-3CAA-4474-ADA3-68A530DE6260}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2240354-3CAA-4474-ADA3-68A530DE6260}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2240354-3CAA-4474-ADA3-68A530DE6260}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2240354-3CAA-4474-ADA3-68A530DE6260}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3831E87-B99E-40A6-99DF-7396EC22C90B}
+	EndGlobalSection
+EndGlobal
